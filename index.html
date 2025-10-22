@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Rodrigo Rodrigues — Cardiologia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="#sobre">Quem Sou Eu</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#agendas">Agendamentos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contato">Contato</a>
+      
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>
+        Cuidado com o coração que vai
+        <span class="highlight">além do diagnóstico</span>
+      </h1>
+      <p>Cardiologia clínica e preventiva com precisão, tecnologia e acolhimento. Atendimento em <strong>Palmas-TO</strong>, <strong>Paraíso do Tocantins-TO</strong> e <strong>Santana do Araguaia-PA</strong>.</p>
+      <a class="cta" href="#agendas">Agendar Consulta</a>
+    </div>
+
+    <!-- wrapper com halo branco atrás da foto -->
+    <div class="photo-wrap">
+      <img src="IMG-20251021-WA0272.png" alt="Dr. Rodrigo Rodrigues — Cardiologista">
+    </div>
+  </section>
+
+  <!-- ECG animado -->
+  <canvas id="ecg" aria-hidden="true"></canvas>
+
+  <!-- Diferenciais -->
+  <section id="diferenciais" class="features fade">
+    <div class="features-grid">
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M12 7.35l-1.45-1.32a2.5 2.5 0 10-3.54 3.53L12 13l4.99-3.44a2.5 2.5 0 00-3.54-3.53L12 7.35z" fill="currentColor"/><path d="M3 15.5c0-.83.67-1.5 1.5-1.5H9c.7 0 1.37.25 1.9.7l.9.77h3.9a2 2 0 010 4H8.7a3.5 3.5 0 01-2.34-.9L3 16.9v-1.4z" fill="currentColor"/></svg>
+        <h3>Atendimento Humanizado</h3>
+        <p>Foco total no paciente, com tempo dedicado para entender cada necessidade individual.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M7 3h6v2H7V3zm7 3H6v2h3v3.09A5.5 5.5 0 0011.5 21H20v-2h-6.77A3.5 3.5 0 019 15.5V8h5V6z" fill="currentColor"/><path d="M4 20h16v2H4z" fill="currentColor"/></svg>
+        <h3>Tecnologia de Ponta</h3>
+        <p>Utilização dos melhores equipamentos para diagnósticos precisos e confiáveis.</p>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 24 24" class="ico"><path d="M12 2a6 6 0 00-6 6c0 4.5 6 12 6 12s6-7.5 6-12a6 6 0 00-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="currentColor"/></svg>
+        <h3>Três Cidades, Uma Excelência</h3>
+        <p>Consultas em Palmas, Paraíso do Tocantins e Santana do Araguaia.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Quem Sou Eu -->
+  <section id="sobre" class="fade">
+    <h2 class="heart">Quem Sou Eu</h2>
+    <p><strong>Dr. Rodrigo Rodrigues</strong> — CRM-TO 3764 · CRM-PA 21368 · RQE 2674 · RQE 2672</p>
+    <p>Sou médico cardiologista e professor, apaixonado por cuidar de pessoas e por ensinar. Acredito que a medicina vai muito além de exames e diagnósticos — ela nasce do encontro humano, do olhar atento e da escuta sensível.</p>
+    <p>Atuo com dedicação nas cidades de <strong>Palmas</strong>, <strong>Paraíso do Tocantins</strong> e <strong>Santana do Araguaia</strong>, buscando unir tecnologia, ciência e humanidade em cada atendimento.</p>
+    <div class="stats">
+      <div><div class="stat" data-target="18">0</div><div class="label">Anos de Experiência</div></div>
+      <div><div class="stat" data-target="4500">0</div><div class="label">Pacientes Atendidos</div></div>
+      <div><div class="stat" data-target="1200">0</div><div class="label">Exames Realizados</div></div>
+    </div>
+  </section>
+
+  <!-- Especialidades -->
+  <section id="especialidades" class="fade">
+    <h2>Especialidades</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 019 9h-2a7 7 0 10-7 7v2A9 9 0 0112 3z"/></svg>
+          <div><h3>Cardiologia Preventiva</h3><p>Mapeamento de risco e planos personalizados.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h18v2H3v14h18v-2H5V4z"/></svg>
+          <div><h3>Check-up Cardiovascular</h3><p>Exames e protocolos atualizados para diagnóstico precoce.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h6l2-3 2 6 2-4h4v2h-3l-3 6-2-6-2 3H4z"/></svg>
+          <div><h3>Eletro & Ecocardiograma</h3><p>Análise elétrica e estrutural do coração com precisão.</p></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="line">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4h10v2H7zM5 8h14v2H5z"/></svg>
+          <div><h3>Avaliação Pré-Operatória</h3><p>Estratificação de risco e liberação cirúrgica com segurança.</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Agendamentos -->
+  <section id="agendas" class="agendas fade">
+    <h2>Agendamentos por Clínica</h2>
+    <div class="clinic-grid">
+
+      <article class="clinic-card">
+        <h3>CardioPrime — Paraíso do Tocantins</h3>
+        <p class="city">Paraíso do Tocantins — TO</p>
+        <p class="addr">R. Alfredo Nasser, 1293 - Centro, 77600-000</p>
+        <div class="btn-row">
+          <a class="btn-mini btn-wa" href="https://api.whatsapp.com/send?phone=556392090274&text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Rodrigo!" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn-mini btn-map" href="https://maps.app.goo.gl/z29qZDHeVq5g3GWE6" target="_blank" rel="noopener">Ver no Mapa</a>
+          <a class="btn-mini btn-call" href="tel:+5563XXXXXXXXX">Ligar</a>
+        </div>
+      </article>
+
+      <article class="clinic-card">
+        <h3>CardioPrime — Santana do Araguaia</h3>
+        <p class="city">Santana do Araguaia — PA</p>
+        <p class="addr">R. Paulo Oliveira, 38, 68560-000</p>
+        <div class="btn-row">
+          <a class="btn-mini btn-wa" href="https://api.whatsapp.com/send?phone=559484180252&text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Rodrigo!" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn-mini btn-map" href="https://maps.app.goo.gl/fAeEDcs6RUyUMaDWA" target="_blank" rel="noopener">Ver no Mapa</a>
+          <a class="btn-mini btn-call" href="tel:+5591XXXXXXXXX">Ligar</a>
+        </div>
+      </article>
+
+      <article class="clinic-card">
+        <h3>CardioLife — Palmas</h3>
+        <p class="city">Palmas — TO</p>
+        <p class="addr">Quadra 501 Sul Avenida NS 1 lote 9, conjunto 2 - Centro - Plano Diretor Sul, 77016-524</p>
+        <div class="btn-row">
+          <a class="btn-mini btn-wa" href="https://api.whatsapp.com/send?phone=556392061822&text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Rodrigo!" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn-mini btn-map" href="https://share.google/Ts3ISn3XlHjmHLx4S" target="_blank" rel="noopener">Ver no Mapa</a>
+          <a class="btn-mini btn-call" href="tel:+5563YYYYYYYYY">Ligar</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="fade">
+    <h2>Dúvidas Frequentes</h2>
+    <div class="faq">
+      <div class="faq-item"><div class="faq-q">Quando procurar um cardiologista?<span>+</span></div><div class="faq-a">Dor no peito, palpitações, falta de ar ou histórico familiar.</div></div>
+      <div class="faq-item"><div class="faq-q">Check-up é necessário sem sintomas?<span>+</span></div><div class="faq-a">Sim. O check-up identifica riscos precocemente.</div></div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="fade">
+    <h2>Fale com nossa equipe</h2>
+    <a class="cta" href="#agendas">Ver Agendamentos</a>
+  </section>
+
+  <footer>© 2025 Dr. Rodrigo Rodrigues — Cardiologia e Medicina Interna.</footer>
+
+  <a href="https://www.instagram.com/rodrigorcardio/" target="_blank" class="float-ig" aria-label="Instagram">
+  <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+    <path d="M224,141c-63.6,0-115,51.4-115,115s51.4,115,115,115s115-51.4,115-115S287.6,141,224,141z M224,324
+      c-37.8,0-68.5-30.7-68.5-68.5S186.2,187,224,187s68.5,30.7,68.5,68.5S261.8,324,224,324z M370.5,136
+      c0,14.9-12.1,27-27,27s-27-12.1-27-27s12.1-27,27-27S370.5,121.1,370.5,136z M448,80v352c0,44.2-35.8,80-80,80H80
+      c-44.2,0-80-35.8-80-80V80C0,35.8,35.8,0,80,0h288C412.2,0,448,35.8,448,80z M398.8,80c0-11.2-9.1-20.3-20.3-20.3H69.5
+      C58.3,59.7,49.2,68.8,49.2,80v352c0,11.2,9.1,20.3,20.3,20.3h308.9c11.2,0,20.3-9.1,20.3-20.3L398.8,80L398.8,80z"/>
+  </svg>
+</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
